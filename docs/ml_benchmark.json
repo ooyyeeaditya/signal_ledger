@@ -1,0 +1,142 @@
+{
+  "dataset": "Simulated transactions (not real PayPal data)",
+  "train_rows": 7500,
+  "test_rows": 2500,
+  "positive_rate": 0.122,
+  "threshold": 0.35,
+  "logistic_regression": {
+    "roc_auc": 0.788,
+    "average_precision": 0.4025,
+    "precision_at_threshold": 0.4965,
+    "recall_at_threshold": 0.2328,
+    "f1_at_threshold": 0.317,
+    "brier": 0.0899,
+    "confusion_matrix": [
+      [
+        2123,
+        72
+      ],
+      [
+        234,
+        71
+      ]
+    ]
+  },
+  "rule_baseline": {
+    "roc_auc": 0.6554,
+    "average_precision": 0.2232,
+    "precision_at_threshold": 1.0,
+    "recall_at_threshold": 0.0164,
+    "f1_at_threshold": 0.0323,
+    "brier": 0.103,
+    "confusion_matrix": [
+      [
+        2195,
+        0
+      ],
+      [
+        300,
+        5
+      ]
+    ]
+  },
+  "without_graph_features": {
+    "roc_auc": 0.7172,
+    "average_precision": 0.2952,
+    "precision_at_threshold": 0.5345,
+    "recall_at_threshold": 0.1016,
+    "f1_at_threshold": 0.1708,
+    "brier": 0.0985,
+    "confusion_matrix": [
+      [
+        2168,
+        27
+      ],
+      [
+        274,
+        31
+      ]
+    ]
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.15,
+      "roc_auc": 0.788,
+      "average_precision": 0.4025,
+      "precision_at_threshold": 0.308,
+      "recall_at_threshold": 0.5967,
+      "f1_at_threshold": 0.4062,
+      "brier": 0.0899,
+      "confusion_matrix": [
+        [
+          1786,
+          409
+        ],
+        [
+          123,
+          182
+        ]
+      ]
+    },
+    {
+      "threshold": 0.35,
+      "roc_auc": 0.788,
+      "average_precision": 0.4025,
+      "precision_at_threshold": 0.4965,
+      "recall_at_threshold": 0.2328,
+      "f1_at_threshold": 0.317,
+      "brier": 0.0899,
+      "confusion_matrix": [
+        [
+          2123,
+          72
+        ],
+        [
+          234,
+          71
+        ]
+      ]
+    },
+    {
+      "threshold": 0.65,
+      "roc_auc": 0.788,
+      "average_precision": 0.4025,
+      "precision_at_threshold": 0.75,
+      "recall_at_threshold": 0.059,
+      "f1_at_threshold": 0.1094,
+      "brier": 0.0899,
+      "confusion_matrix": [
+        [
+          2189,
+          6
+        ],
+        [
+          287,
+          18
+        ]
+      ]
+    }
+  ],
+  "limitations": "Random split of synthetic data; results do not establish real-world fraud performance.",
+  "pytorch_challenger": {
+    "model": "PyTorch MLP",
+    "dataset": "Synthetic, same split as baseline",
+    "epochs": 30,
+    "roc_auc": 0.782,
+    "average_precision": 0.3811,
+    "precision_at_threshold": 0.5263,
+    "recall_at_threshold": 0.1967,
+    "f1_at_threshold": 0.2864,
+    "brier": 0.0915,
+    "confusion_matrix": [
+      [
+        2141,
+        54
+      ],
+      [
+        245,
+        60
+      ]
+    ]
+  }
+}

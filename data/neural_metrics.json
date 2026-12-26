@@ -1,0 +1,21 @@
+{
+  "model": "PyTorch MLP",
+  "dataset": "Synthetic, same split as baseline",
+  "epochs": 30,
+  "roc_auc": 0.782,
+  "average_precision": 0.3811,
+  "precision_at_threshold": 0.5263,
+  "recall_at_threshold": 0.1967,
+  "f1_at_threshold": 0.2864,
+  "brier": 0.0915,
+  "confusion_matrix": [
+    [
+      2141,
+      54
+    ],
+    [
+      245,
+      60
+    ]
+  ]
+}

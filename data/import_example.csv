@@ -1,0 +1,5 @@
+transaction_id,account_id,device_id,destination_id,amount_usd,account_age_days,attempts_24h,failed_attempts_24h,address_mismatch
+IMP-01,AC-01,DEV-01,DST-01,899,8,12,6,1
+IMP-02,AC-02,DEV-01,DST-01,650,20,8,4,1
+IMP-03,AC-03,DEV-01,DST-02,120,365,3,0,0
+IMP-04,AC-04,DEV-02,DST-03,48.50,660,2,0,0

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142c31"><title>SignalLedger — Payment review</title><link rel="stylesheet" href="/assets/styles.css"></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <a class="brand" href="#queue"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i></span><span>SignalLedger<small>MERCHANT TOOLS</small></span></a>
+  <div class="workspace"><span class="workspace-icon">S</span><span><strong>Merchant workspace</strong><small>Local review environment</small></span></div>
+  <nav aria-label="Main navigation">
+    <button class="nav active" data-view="queue"><span class="nav-icon">▤</span> Review queue <span class="nav-count" id="nav-count">—</span></button>
+    <button class="nav" data-view="import"><span class="nav-icon">↑</span> Import transactions</button>
+    <button class="nav" data-view="lab"><span class="nav-icon">◫</span> Model evaluation</button>
+    <button class="nav" data-view="guide"><span class="nav-icon">▧</span> Review playbook</button>
+  </nav>
+  <div class="side-bottom"><span class="status-dot"></span><span>Local workspace<small>No payments are processed here.</small></span></div>
+</aside>
+<main>
+<header class="topbar"><div class="crumb"><span>Workspace</span><span>/</span><strong id="crumb">Review queue</strong></div><div class="top-actions"><span class="connection"><i></i> Local service</span><span class="avatar">SL</span></div></header>
+<div class="content" id="content" tabindex="-1" aria-live="polite"></div>
+</main>
+</div>
+<div id="toast" role="status" class="toast" hidden></div>
+<script src="/assets/app.js" defer></script>
+</body></html>

@@ -1,0 +1,97 @@
+{
+  "mode": "TF-IDF + transformer embeddings",
+  "cases": 8,
+  "hit_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "mean_latency_ms": 922.65,
+  "details": [
+    {
+      "question": "What do I inspect for suspicious payment triage?",
+      "expected": "PB-01",
+      "retrieved": [
+        "PB-01",
+        "PB-02",
+        "PB-05"
+      ],
+      "rank": 1,
+      "ms": 7192.46
+    },
+    {
+      "question": "A customer had repeated failed authorizations and retries.",
+      "expected": "PB-02",
+      "retrieved": [
+        "PB-02",
+        "PB-06",
+        "PB-01"
+      ],
+      "rank": 1,
+      "ms": 26.93
+    },
+    {
+      "question": "Several accounts share the same device, what does that mean?",
+      "expected": "PB-03",
+      "retrieved": [
+        "PB-03",
+        "PB-07",
+        "PB-01"
+      ],
+      "rank": 1,
+      "ms": 19.17
+    },
+    {
+      "question": "How do I review an address mismatch and tracking?",
+      "expected": "PB-04",
+      "retrieved": [
+        "PB-04",
+        "PB-01",
+        "PB-02"
+      ],
+      "rank": 1,
+      "ms": 23.74
+    },
+    {
+      "question": "What evidence do I gather for a dispute?",
+      "expected": "PB-05",
+      "retrieved": [
+        "PB-05",
+        "PB-08",
+        "PB-03"
+      ],
+      "rank": 1,
+      "ms": 21.21
+    },
+    {
+      "question": "A refund is requested to a different payment account.",
+      "expected": "PB-06",
+      "retrieved": [
+        "PB-06",
+        "PB-01",
+        "PB-02"
+      ],
+      "rank": 1,
+      "ms": 23.61
+    },
+    {
+      "question": "How should I protect card numbers, CVV and personal details?",
+      "expected": "PB-07",
+      "retrieved": [
+        "PB-07",
+        "PB-04",
+        "PB-02"
+      ],
+      "rank": 1,
+      "ms": 31.52
+    },
+    {
+      "question": "What is the limitation of a synthetic model and how do I record decisions?",
+      "expected": "PB-08",
+      "retrieved": [
+        "PB-08",
+        "PB-07",
+        "PB-05"
+      ],
+      "rank": 1,
+      "ms": 42.6
+    }
+  ]
+}

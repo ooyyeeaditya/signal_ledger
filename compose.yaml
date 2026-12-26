@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - signal-data:/app/data/store
+    environment:
+      SIGNALLEDGER_DB: /app/data/store/signal.sqlite3
+      ENABLE_EXTERNAL_LLM: "0"
+    restart: unless-stopped
+volumes:
+  signal-data:
